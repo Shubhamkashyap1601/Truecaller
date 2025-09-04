@@ -1,0 +1,8 @@
+Hello world!
+This is a test file.
+It contains multiple lines
+to help test the line counter functionality.
+The word counter should also work well with this content.
+Some words will be repeated to test frequency counting.
+This is a test file with repeated words.
+Hello again! The word counter should count these words.
